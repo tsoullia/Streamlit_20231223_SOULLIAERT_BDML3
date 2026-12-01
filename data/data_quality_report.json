@@ -1,0 +1,76 @@
+{
+  "lignes_brutes": 3309,
+  "colonnes_brutes": [
+    "Numéro de radar",
+    "Type de radar",
+    "Date de mise en service",
+    "VMA",
+    "Latitude",
+    "Longitude"
+  ],
+  "valeurs_manquantes": {
+    "id": 0,
+    "type": 0,
+    "vma": 678,
+    "lat": 0,
+    "lon": 0
+  },
+  "doublons_identifiant": 0,
+  "doublons_lignes_completes": 0,
+  "doublons_coordonnees": 2,
+  "formats_identifiant": {
+    "numériques": 2631,
+    "préfixe FE": 678
+  },
+  "types_inconnus": [],
+  "repartition_types": {
+    "ETT": 1492,
+    "ETF": 605,
+    "ETD": 554,
+    "ETFR": 496,
+    "ETPN": 69,
+    "ETVM": 66,
+    "ETU": 27
+  },
+  "dates_invalides": 0,
+  "date_min": "2003-10-31",
+  "date_max": "2025-12-30",
+  "dates_futures": 0,
+  "dates_avec_heure_non_nulle": 609,
+  "vma_manquante_par_type": {
+    "ETFR": 496,
+    "ETPN": 69,
+    "ETT": 101,
+    "ETU": 12
+  },
+  "vma_manquante_total": 678,
+  "vma_valeurs": {
+    "30": 6,
+    "50": 494,
+    "60": 4,
+    "70": 448,
+    "80": 952,
+    "90": 659,
+    "110": 52,
+    "130": 16
+  },
+  "vma_atypiques_30_60": 10,
+  "coordonnees_hors_bornes": 0,
+  "rattachement_geographique": {
+    "dans le polygone": 3307,
+    "plus proche département (≤ 15 km)": 2
+  },
+  "rattachement_distance_max_km": 0.01,
+  "radars_non_rattaches": 0,
+  "radars_outre_mer": 103,
+  "radars_metropole": 3206,
+  "departements_sans_radar": [
+    "976"
+  ],
+  "lignes_finales": 3309,
+  "population_totale_referentiel": 68350798,
+  "sources_reference": {
+    "contours": "gregoiredavid/france-geojson (departements-avec-outre-mer.geojson)",
+    "population_regions": "@etalab/decoupage-administratif 6.1.0 (population municipale INSEE par commune)"
+  }
+}

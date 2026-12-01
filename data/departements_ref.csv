@@ -1,0 +1,102 @@
+code_dep,nom_dep,code_region,nom_region,zone,population,superficie_km2,centre_lat,centre_lon
+01,Ain,84,Auvergne-Rhône-Alpes,Métropole,679344,5785.5,46.0651,5.2847
+02,Aisne,32,Hauts-de-France,Métropole,523342,7412.2,49.4533,3.6068
+03,Allier,84,Auvergne-Rhône-Alpes,Métropole,333298,7379.3,46.3672,3.1638
+04,Alpes-de-Haute-Provence,93,Provence-Alpes-Côte d'Azur,Métropole,168054,6995.2,44.1641,6.1849
+05,Hautes-Alpes,93,Provence-Alpes-Côte d'Azur,Métropole,143467,5690.6,44.6568,6.3507
+06,Alpes-Maritimes,93,Provence-Alpes-Côte d'Azur,Métropole,1128418,4294.3,43.9209,7.2418
+07,Ardèche,84,Auvergne-Rhône-Alpes,Métropole,334231,5565.8,44.8157,4.3991
+08,Ardennes,44,Grand Est,Métropole,265893,5244.9,49.6976,4.6714
+09,Ariège,76,Occitanie,Métropole,155722,4911.7,42.9434,1.4069
+10,Aube,44,Grand Est,Métropole,310447,6027.8,48.3206,4.1907
+11,Aude,76,Occitanie,Métropole,379648,6344.2,43.0548,2.5129
+12,Aveyron,76,Occitanie,Métropole,279609,8773.5,44.3166,2.5053
+13,Bouches-du-Rhône,93,Provence-Alpes-Côte d'Azur,Métropole,2087658,5090.8,43.5417,5.3765
+14,Calvados,28,Normandie,Métropole,709441,5591.4,49.0908,-0.2399
+15,Cantal,84,Auvergne-Rhône-Alpes,Métropole,144196,5774.3,45.0495,2.6997
+16,Charente,75,Nouvelle-Aquitaine,Métropole,352683,5974.0,45.6662,0.0977
+17,Charente-Maritime,75,Nouvelle-Aquitaine,Métropole,672279,7058.4,45.7295,-0.8237
+18,Cher,24,Centre-Val de Loire,Métropole,298660,7305.9,47.0245,2.5758
+19,Corrèze,75,Nouvelle-Aquitaine,Métropole,240826,5898.5,45.3442,1.8175
+21,Côte-d'Or,27,Bourgogne-Franche-Comté,Métropole,540100,8801.7,47.4657,4.7484
+22,Côtes-d'Armor,53,Bretagne,Métropole,611859,6987.8,48.4575,-2.75
+23,Creuse,75,Nouvelle-Aquitaine,Métropole,115527,5600.0,46.0591,2.049
+24,Dordogne,75,Nouvelle-Aquitaine,Métropole,417614,9222.6,45.1425,0.6319
+25,Doubs,27,Bourgogne-Franche-Comté,Métropole,547163,5256.1,47.0676,6.236
+26,Drôme,84,Auvergne-Rhône-Alpes,Métropole,524207,6559.3,44.7299,5.2045
+27,Eure,28,Normandie,Métropole,602714,6033.2,49.0759,0.9656
+28,Eure-et-Loir,24,Centre-Val de Loire,Métropole,433129,5932.1,48.4471,1.3998
+29,Finistère,53,Bretagne,Métropole,933455,6766.9,48.2451,-3.8252
+2A,Corse-du-Sud,94,Corse,Métropole,168306,4019.0,41.8734,9.0089
+2B,Haute-Corse,94,Corse,Métropole,187180,4707.2,42.422,9.101
+30,Gard,76,Occitanie,Métropole,770940,5875.4,43.9598,4.2968
+31,Haute-Garonne,76,Occitanie,Métropole,1471468,6358.2,43.3054,0.9727
+32,Gers,76,Occitanie,Métropole,192645,6300.6,43.6956,0.4096
+33,Gironde,75,Nouvelle-Aquitaine,Métropole,1690493,10385.0,44.8843,-0.6045
+34,Hérault,76,Occitanie,Métropole,1230289,6230.2,43.5928,3.3885
+35,Ille-et-Vilaine,53,Bretagne,Métropole,1120666,6839.0,48.1712,-1.6497
+36,Indre,24,Centre-Val de Loire,Métropole,216069,6899.6,46.8126,1.5385
+37,Indre-et-Loire,24,Centre-Val de Loire,Métropole,619362,6157.5,47.2235,0.687
+38,Isère,84,Auvergne-Rhône-Alpes,Métropole,1298990,7879.3,45.2899,5.6347
+39,Jura,27,Bourgogne-Franche-Comté,Métropole,257973,5049.6,46.7834,5.7828
+40,Landes,75,Nouvelle-Aquitaine,Métropole,433570,9351.9,44.0093,-0.6437
+41,Loir-et-Cher,24,Centre-Val de Loire,Métropole,328543,6421.7,47.6597,1.2972
+42,Loire,84,Auvergne-Rhône-Alpes,Métropole,774133,4804.2,45.7541,4.0453
+43,Haute-Loire,84,Auvergne-Rhône-Alpes,Métropole,228654,5004.2,45.0858,3.8338
+44,Loire-Atlantique,52,Pays de la Loire,Métropole,1487570,7008.4,47.3479,-1.8726
+45,Loiret,24,Centre-Val de Loire,Métropole,691268,6813.1,47.9145,2.3068
+46,Lot,76,Occitanie,Métropole,176473,5226.2,44.6251,1.6659
+47,Lot-et-Garonne,75,Nouvelle-Aquitaine,Métropole,333602,5385.2,44.3689,0.4536
+48,Lozère,76,Occitanie,Métropole,76486,5175.8,44.5423,3.5208
+49,Maine-et-Loire,52,Pays de la Loire,Métropole,833776,7172.4,47.3914,-0.391
+50,Manche,28,Normandie,Métropole,497522,6021.5,49.0918,-1.245
+51,Marne,44,Grand Est,Métropole,563076,8197.1,48.9625,4.3135
+52,Haute-Marne,44,Grand Est,Métropole,168331,6256.8,48.1329,5.2532
+53,Mayenne,52,Pays de la Loire,Métropole,305468,5213.5,48.1508,-0.6492
+54,Meurthe-et-Moselle,44,Grand Est,Métropole,732236,5284.8,48.9561,5.9872
+55,Meuse,44,Grand Est,Métropole,180290,6234.7,49.0128,5.429
+56,Morbihan,53,Bretagne,Métropole,783390,6841.4,47.8259,-2.7151
+57,Moselle,44,Grand Est,Métropole,1051309,6253.1,49.0204,6.5384
+58,Nièvre,27,Bourgogne-Franche-Comté,Métropole,201417,6875.4,47.1193,3.5444
+59,Nord,32,Hauts-de-France,Métropole,2615635,5750.8,50.5291,3.0885
+60,Oise,32,Hauts-de-France,Métropole,829899,5889.8,49.4126,2.4063
+61,Orne,28,Normandie,Métropole,275201,6146.6,48.5769,0.0437
+62,Pas-de-Calais,32,Hauts-de-France,Métropole,1457905,6694.4,50.5135,2.2592
+63,Puy-de-Dôme,84,Auvergne-Rhône-Alpes,Métropole,664453,8015.2,45.7714,3.0841
+64,Pyrénées-Atlantiques,75,Nouvelle-Aquitaine,Métropole,706564,7687.1,43.187,-0.7286
+65,Hautes-Pyrénées,76,Occitanie,Métropole,231349,4521.1,43.1417,0.1553
+66,Pyrénées-Orientales,76,Occitanie,Métropole,496855,4139.2,42.6254,2.5066
+67,Bas-Rhin,44,Grand Est,Métropole,1163810,4797.8,48.5982,7.533
+68,Haut-Rhin,44,Grand Est,Métropole,770738,3532.3,47.8661,7.2317
+69,Rhône,84,Auvergne-Rhône-Alpes,Métropole,1914667,3258.6,45.8823,4.6116
+70,Haute-Saône,27,Bourgogne-Franche-Comté,Métropole,233185,5390.4,47.6377,6.0947
+71,Saône-et-Loire,27,Bourgogne-Franche-Comté,Métropole,550310,8614.7,46.6561,4.5587
+72,Sarthe,52,Pays de la Loire,Métropole,566733,6245.5,48.0271,0.2539
+73,Savoie,84,Auvergne-Rhône-Alpes,Métropole,448226,6271.1,45.4953,6.3841
+74,Haute-Savoie,84,Auvergne-Rhône-Alpes,Métropole,861158,4605.7,46.0452,6.3444
+75,Paris,11,Île-de-France,Métropole,2103778,105.4,48.8608,2.3203
+76,Seine-Maritime,28,Normandie,Métropole,1260964,6319.6,49.6614,0.9393
+77,Seine-et-Marne,11,Île-de-France,Métropole,1468108,5927.0,48.6194,3.0419
+78,Yvelines,11,Île-de-France,Métropole,1485086,2306.8,48.762,1.888
+79,Deux-Sèvres,75,Nouvelle-Aquitaine,Métropole,375229,6040.2,46.5392,-0.2995
+80,Somme,32,Hauts-de-France,Métropole,565413,6195.5,49.9692,2.3741
+81,Tarn,76,Occitanie,Métropole,397352,5782.0,43.7929,2.1337
+82,Tarn-et-Garonne,76,Occitanie,Métropole,265817,3730.6,44.081,1.2056
+83,Var,93,Provence-Alpes-Côte d'Azur,Métropole,1119307,6031.5,43.4173,6.2661
+84,Vaucluse,93,Provence-Alpes-Côte d'Azur,Métropole,572056,3578.2,43.9942,5.182
+85,Vendée,52,Pays de la Loire,Métropole,713609,6773.2,46.6758,-1.2914
+86,Vienne,75,Nouvelle-Aquitaine,Métropole,438897,7039.1,46.612,0.4652
+87,Haute-Vienne,75,Nouvelle-Aquitaine,Métropole,373167,5557.0,45.9189,1.2032
+88,Vosges,44,Grand Est,Métropole,357248,5897.4,48.1635,6.3822
+89,Yonne,27,Bourgogne-Franche-Comté,Métropole,332267,7461.4,47.8553,3.6451
+90,Territoire de Belfort,27,Bourgogne-Franche-Comté,Métropole,140255,611.1,47.6293,6.8996
+91,Essonne,11,Île-de-France,Métropole,1338485,1819.7,48.5301,2.2397
+92,Hauts-de-Seine,11,Île-de-France,Métropole,1654712,175.5,48.8403,2.1987
+93,Seine-Saint-Denis,11,Île-de-France,Métropole,1704316,236.8,48.9099,2.453
+94,Val-de-Marne,11,Île-de-France,Métropole,1426929,245.0,48.7755,2.4546
+95,Val-d'Oise,11,Île-de-France,Métropole,1281653,1253.1,49.0751,2.2087
+971,Guadeloupe,01,Guadeloupe,Outre-mer,384160,1635.9,16.1542,-61.6777
+972,Martinique,02,Martinique,Outre-mer,360630,1107.3,14.6365,-61.0157
+973,Guyane,03,Guyane,Outre-mer,293996,83751.2,3.932,-53.0341
+974,La Réunion,04,La Réunion,Outre-mer,889679,2503.5,-21.1307,55.5364
+976,Mayotte,06,Mayotte,Outre-mer,256518,366.5,-12.8254,45.1486

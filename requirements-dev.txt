@@ -1,0 +1,6 @@
+# Outils pour RECONSTRUIRE les données (python -m src.prepare_data) et lancer les tests.
+# Inutile pour simplement lancer l'application (voir requirements.txt).
+-r requirements.txt
+shapely==2.2.0
+pyproj==3.8.0
+pytest==9.1.1
